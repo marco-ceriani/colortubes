@@ -44,9 +44,9 @@
         display: grid;
         grid-auto-columns: 1fr;
         grid-auto-flow: dense;
+        --num-rows: 1;
     }
     :global(.tubes-container > .tube-slot) {
-        --num-rows: 1;
         grid-row: calc(
             round(
                 up,
@@ -54,10 +54,10 @@
             )
         );
     }
-    :global(.tubes-container:has(> :nth-child(7)) > .tube-slot) {
+    :global(.tubes-container:has(> :nth-child(7))) {
         --num-rows: 2;
     }
-    :global(.tubes-container:has(> :nth-child(15)) > .tube-slot) {
+    :global(.tubes-container:has(> :nth-child(15))) {
         --num-rows: 3;
     }
 </style>
